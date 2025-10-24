@@ -45,7 +45,7 @@ function App() {
       <CanvasThree isActive={isActive} />
       <Header isActive={isActive} />
       <Editor onCreate={onCreate} />
-      <List />
+      <List todos={todos} />
     </div>
   );
 }

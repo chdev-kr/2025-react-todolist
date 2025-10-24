@@ -25,7 +25,7 @@ const Editor = ({ onCreate }) => {
 
   return (
     <>
-      <h3 class="sr-only">투두 리스트 입력</h3>
+      <h3 className="sr-only">투두 리스트 입력</h3>
       <h4>오늘 할 일</h4>
       <div className="Editor">
         <input
