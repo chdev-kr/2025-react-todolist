@@ -51,12 +51,16 @@ function App() {
       )
     );
   };
+
+  const onDelete = (targetId) => {
+    setTodos(todos.filter((todo) => todo.id !== targetId));
+  };
   return (
     <div className="App">
       <CanvasThree isActive={isActive} />
       <Header isActive={isActive} />
       <Editor onCreate={onCreate} />
-      <List todos={todos} onUpdate={onUpdate} />
+      <List todos={todos} onUpdate={onUpdate} onDelete={onDelete} />
     </div>
   );
 }
